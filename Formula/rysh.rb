@@ -5,13 +5,13 @@
 class Rysh < Formula
   desc "Agentic terminal multiplexer for code development (open-source build)"
   homepage "https://github.com/rysh-ai/rysh-cli-parent"
-  version "0.2.17"
+  version "0.2.24"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/rysh-ai/rysh-cli-code/releases/download/v0.2.17/rysh_darwin_amd64.tar.gz"
-      sha256 "d73ade816fbf8bb78540f158efa080dfec933f4f4fbaf70a0dd8661380efb05e"
+      url "https://packages.rysh.ai/oss/releases/v0.2.24/rysh_darwin_amd64.tar.gz"
+      sha256 "b5868575053ada7493cd13640a95f77e01bc212c2d0bd2d0cdd55287024d2001"
 
       define_method(:install) do
         bin.install "rysh"
@@ -20,8 +20,8 @@ class Rysh < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/rysh-ai/rysh-cli-code/releases/download/v0.2.17/rysh_darwin_arm64.tar.gz"
-      sha256 "c836aa7239a0176eb3c49722ae0038a103dc08b106f0a08a86e4a10710a99de0"
+      url "https://packages.rysh.ai/oss/releases/v0.2.24/rysh_darwin_arm64.tar.gz"
+      sha256 "7c815c62091c3c2db8f192fd920c747e4a8abbd5cbfaaf03853312e38b471863"
 
       define_method(:install) do
         bin.install "rysh"
@@ -33,8 +33,8 @@ class Rysh < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rysh-ai/rysh-cli-code/releases/download/v0.2.17/rysh_linux_amd64.tar.gz"
-      sha256 "427d543654de510d16e0ba18cba439fda4eb7969e5663a66a1f2d2dcfafabc0b"
+      url "https://packages.rysh.ai/oss/releases/v0.2.24/rysh_linux_amd64.tar.gz"
+      sha256 "481eb25ec297a704837693eb12b35afc44083ec8d27a68055ff3d8685ba44011"
       define_method(:install) do
         bin.install "rysh"
         mkdir_p etc/"rysh"
@@ -42,8 +42,8 @@ class Rysh < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rysh-ai/rysh-cli-code/releases/download/v0.2.17/rysh_linux_arm64.tar.gz"
-      sha256 "3bfebebddce071e9b6965b0f23f916c5ca3339b6db5f9805019ff6a906501cb9"
+      url "https://packages.rysh.ai/oss/releases/v0.2.24/rysh_linux_arm64.tar.gz"
+      sha256 "c2dda87fc9ca59c9505d0319baf9e2c098f6db7f3759254a9e67d516cfe904e2"
       define_method(:install) do
         bin.install "rysh"
         mkdir_p etc/"rysh"
