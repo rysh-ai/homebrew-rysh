@@ -5,12 +5,12 @@
 class Ry < Formula
   desc "Agentic development environment (rysh.ai private build)"
   homepage "https://rysh.ai"
-  version "0.2.24"
+  version "0.2.30"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://packages.rysh.ai/releases/v0.2.24/ry_darwin_amd64.tar.gz"
-      sha256 "d07cfd8c1ed51c1fe6e808273cfa50ff09f59f2af923c3f3b97fb39d4d6ed191"
+      url "https://packages.rysh.ai/releases/v0.2.30/ry_darwin_amd64.tar.gz"
+      sha256 "6dcb089f516327c90787fb4cc1b60b8e12f9244afe48e26881e1905a3c4e4e49"
 
       define_method(:install) do
         bin.install "ry"
@@ -21,8 +21,8 @@ class Ry < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://packages.rysh.ai/releases/v0.2.24/ry_darwin_arm64.tar.gz"
-      sha256 "1a235069df9210ced26600031fce7c8d6a52b609936b34115717865c030713df"
+      url "https://packages.rysh.ai/releases/v0.2.30/ry_darwin_arm64.tar.gz"
+      sha256 "c834bc63ee7d80b74102d52f1ce9df13281ba71906800d7b742dcb04190c92e9"
 
       define_method(:install) do
         bin.install "ry"
@@ -36,8 +36,8 @@ class Ry < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://packages.rysh.ai/releases/v0.2.24/ry_linux_amd64.tar.gz"
-      sha256 "868fee5b17dd34ca7e216cfcac78fd931e8be7823fb2d544a79bdb0d0d37375c"
+      url "https://packages.rysh.ai/releases/v0.2.30/ry_linux_amd64.tar.gz"
+      sha256 "cc6f357d21757decf75026485f209d542a01c8120ce837fc07e6c0cd0c34698e"
       define_method(:install) do
         bin.install "ry"
         mkdir_p etc/"rysh"
@@ -47,8 +47,8 @@ class Ry < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://packages.rysh.ai/releases/v0.2.24/ry_linux_arm64.tar.gz"
-      sha256 "48cac826a39a663f1676e0408f4a475e1d3a2b923b1c390f8923f0d5b61b17ff"
+      url "https://packages.rysh.ai/releases/v0.2.30/ry_linux_arm64.tar.gz"
+      sha256 "860aa2504e2cebaf028c7b3c846a0f6ff2d0fde6c0ed170f0ffd0973e94d738e"
       define_method(:install) do
         bin.install "ry"
         mkdir_p etc/"rysh"
