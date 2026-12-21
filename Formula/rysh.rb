@@ -5,13 +5,13 @@
 class Rysh < Formula
   desc "Agentic terminal multiplexer for code development (open-source build)"
   homepage "https://github.com/rysh-ai/rysh-cli-parent"
-  version "0.2.24"
+  version "0.2.34"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://packages.rysh.ai/oss/releases/v0.2.24/rysh_darwin_amd64.tar.gz"
-      sha256 "b5868575053ada7493cd13640a95f77e01bc212c2d0bd2d0cdd55287024d2001"
+      url "https://packages.rysh.ai/oss/releases/v0.2.34/rysh_darwin_amd64.tar.gz"
+      sha256 "9e092a17ba57c4d06477e8e07e5fdedfce3a7cc95f4b0acabc04f150d966b93d"
 
       define_method(:install) do
         bin.install "rysh"
@@ -20,8 +20,8 @@ class Rysh < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://packages.rysh.ai/oss/releases/v0.2.24/rysh_darwin_arm64.tar.gz"
-      sha256 "7c815c62091c3c2db8f192fd920c747e4a8abbd5cbfaaf03853312e38b471863"
+      url "https://packages.rysh.ai/oss/releases/v0.2.34/rysh_darwin_arm64.tar.gz"
+      sha256 "9006dd46f0e3222324cd2a81dc7bffadaea6a904e7c4df97e162c8b23d5fc880"
 
       define_method(:install) do
         bin.install "rysh"
@@ -33,8 +33,8 @@ class Rysh < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://packages.rysh.ai/oss/releases/v0.2.24/rysh_linux_amd64.tar.gz"
-      sha256 "481eb25ec297a704837693eb12b35afc44083ec8d27a68055ff3d8685ba44011"
+      url "https://packages.rysh.ai/oss/releases/v0.2.34/rysh_linux_amd64.tar.gz"
+      sha256 "2caaea31aa7122c1cd9dc5d50564437a854ac3b037a67afadb17b602705c9cdc"
       define_method(:install) do
         bin.install "rysh"
         mkdir_p etc/"rysh"
@@ -42,8 +42,8 @@ class Rysh < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://packages.rysh.ai/oss/releases/v0.2.24/rysh_linux_arm64.tar.gz"
-      sha256 "c2dda87fc9ca59c9505d0319baf9e2c098f6db7f3759254a9e67d516cfe904e2"
+      url "https://packages.rysh.ai/oss/releases/v0.2.34/rysh_linux_arm64.tar.gz"
+      sha256 "595f495202ae9ba9a59fa3f4901c4d3dd470f3ebb5ce6723e2d8832788429b60"
       define_method(:install) do
         bin.install "rysh"
         mkdir_p etc/"rysh"
